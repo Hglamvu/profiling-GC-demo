@@ -1,0 +1,39 @@
+[0.011s][info][gc] Using G1
+[0.011s][info][gc,init] Version: 17.0.10+7 (release)
+[0.011s][info][gc,init] CPUs: 8 total, 8 available
+[0.011s][info][gc,init] Memory: 16384M
+[0.011s][info][gc,init] Large Page Support: Disabled
+[0.011s][info][gc,init] NUMA Support: Disabled
+[0.011s][info][gc,init] Compressed Oops: Enabled (Zero based)
+[0.011s][info][gc,init] Heap Region Size: 1M
+[0.011s][info][gc,init] Heap Min Capacity: 32M
+[0.011s][info][gc,init] Heap Initial Capacity: 32M
+[0.011s][info][gc,init] Heap Max Capacity: 64M
+[0.011s][info][gc,init] Pre-touch: Disabled
+[0.011s][info][gc,init] Parallel Workers: 8
+[0.012s][info][gc,init] Concurrent Workers: 2
+[0.012s][info][gc,init] Concurrent Refinement Workers: 8
+[0.012s][info][gc,init] Periodic GC: Disabled
+[0.012s][info][gc,metaspace] CDS archive(s) not mapped
+[0.012s][info][gc,metaspace] Compressed class space mapped at: 0x0000000800000000-0x0000000840000000, reserved size: 1073741824
+[0.012s][info][gc,metaspace] Narrow klass base: 0x0000000800000000, Narrow klass shift: 0, Narrow klass range: 0x40000000
+[0.125s][info][gc,start    ] GC(0) Pause Young (Normal) (G1 Evacuation Pause)
+[0.125s][info][gc,task     ] GC(0) Using 2 workers of 8 for evacuation
+[0.128s][info][gc,phases   ] GC(0)   Pre Evacuate Collection Set: 0.0ms
+[0.128s][info][gc,phases   ] GC(0)   Merge Heap Roots: 0.0ms
+[0.128s][info][gc,phases   ] GC(0)   Evacuate Collection Set: 3.1ms
+[0.128s][info][gc,phases   ] GC(0)   Post Evacuate Collection Set: 0.2ms
+[0.128s][info][gc,phases   ] GC(0)   Other: 0.1ms
+[0.128s][info][gc,heap     ] GC(0) Eden regions: 14->0(4)
+[0.128s][info][gc,heap     ] GC(0) Survivor regions: 0->2(2)
+[0.128s][info][gc,heap     ] GC(0) Old regions: 0->11
+[0.128s][info][gc,heap     ] GC(0) Archive regions: 0->0
+[0.128s][info][gc,heap     ] GC(0) Humongous regions: 0->0
+[0.128s][info][gc,metaspace] GC(0) Metaspace: 6946K(7168K)->6946K(7168K) NonClass: 6333K(6464K)->6333K(6464K) Class: 612K(704K)->612K(704K)
+[0.128s][info][gc          ] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 14M->12M(32M) 3.479ms
+[0.128s][info][gc,cpu      ] GC(0) User=0.00s Sys=0.00s Real=0.01s
+[0.130s][info][gc,heap,exit] Heap
+[0.130s][info][gc,heap,exit]  garbage-first heap   total 32768K, used 15420K [0x00000007fc000000, 0x0000000800000000)
+[0.130s][info][gc,heap,exit]   region size 1024K, 5 young (5120K), 2 survivors (2048K)
+[0.130s][info][gc,heap,exit]  Metaspace       used 6956K, committed 7168K, reserved 1114112K
+[0.130s][info][gc,heap,exit]   class space    used 614K, committed 704K, reserved 1048576K
